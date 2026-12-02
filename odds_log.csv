@@ -290,3 +290,19 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-01T00:01:17+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,betonlineag,2.0,1.83,1934
 2026-12-01T00:01:17+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,matchbook,1.9,1.8,1934
 2026-12-01T00:01:17+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,pinnacle,2.03,1.83,1934
+2026-12-02T00:01:15+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,nordicbet,2.35,1.6,14949
+2026-12-02T00:01:15+00:00,open,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,nordicbet,2.0,1.8,19214
+2026-12-02T00:01:15+00:00,open,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,nordicbet,1.95,1.85,20654
+2026-12-02T00:01:15+00:00,open,cricket_odi,d003f52d8a4b00654c263fd0162d8c0d,2026-12-04T11:30:00Z,South Africa,Bangladesh,unibet_se,1.11,6.5,3569
+2026-12-02T00:01:15+00:00,open,cricket_odi,d003f52d8a4b00654c263fd0162d8c0d,2026-12-04T11:30:00Z,South Africa,Bangladesh,leovegas_se,1.11,6.5,3569
+2026-12-02T00:01:15+00:00,open,cricket_odi,d003f52d8a4b00654c263fd0162d8c0d,2026-12-04T11:30:00Z,South Africa,Bangladesh,betfair_ex_eu,1.16,6.4,3569
+2026-12-02T00:01:15+00:00,open,cricket_odi,d003f52d8a4b00654c263fd0162d8c0d,2026-12-04T11:30:00Z,South Africa,Bangladesh,gtbets,1.11,6.0,3569
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,nordicbet,1.85,1.95,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,unibet_se,1.8,2.0,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,betsson,1.85,1.95,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,leovegas_se,1.8,2.0,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,betfair_ex_eu,1.88,2.12,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,gtbets,1.8,1.97,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,betonlineag,1.85,1.98,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,matchbook,1.88,2.12,494
+2026-12-02T00:01:15+00:00,open,cricket_international_t20,1c17267f77d11a1f1d72fe83ae1fd092,2026-12-02T08:15:00Z,Australia,England,pinnacle,1.87,1.99,494
