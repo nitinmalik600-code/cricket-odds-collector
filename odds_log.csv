@@ -421,3 +421,16 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-07T11:10:40+00:00,close,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,betfair_ex_eu,1.2,2.66,8479
 2026-12-07T11:10:40+00:00,close,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,leovegas_se,1.16,5.0,8479
 2026-12-07T11:10:40+00:00,close,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,unibet_se,1.16,5.0,8479
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,nordicbet,2.35,1.6,6309
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,betfair_ex_eu,2.52,1.5,6309
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,gtbets,2.32,1.6,6309
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,williamhill,2.3,1.62,6309
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,nordicbet,2.0,1.8,10574
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,betfair_ex_eu,1.76,1.74,10574
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,williamhill,2.0,1.8,10574
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,nordicbet,1.95,1.85,12014
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,betfair_ex_eu,1.57,1.57,12014
+2026-12-08T00:01:11+00:00,open,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,williamhill,2.0,1.8,12014
+2026-12-08T00:01:11+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,betfair_ex_eu,1.2,5.5,7709
+2026-12-08T00:01:11+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,leovegas_se,1.16,5.0,7709
+2026-12-08T00:01:11+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,unibet_se,1.16,5.0,7709
