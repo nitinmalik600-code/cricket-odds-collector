@@ -434,3 +434,26 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-08T00:01:11+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,betfair_ex_eu,1.2,5.5,7709
 2026-12-08T00:01:11+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,leovegas_se,1.16,5.0,7709
 2026-12-08T00:01:11+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,unibet_se,1.16,5.0,7709
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,nordicbet,2.35,1.6,4869
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,betfair_ex_eu,2.52,1.5,4869
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,gtbets,2.35,1.6,4869
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,e0ca315747e3048e5dfa370b7e383c0a,2026-12-12T09:10:00Z,Melbourne Renegades,Perth Scorchers,williamhill,2.3,1.62,4869
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,nordicbet,2.0,1.8,9134
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,betfair_ex_eu,2.3,1.75,9134
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,williamhill,2.0,1.8,9134
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,nordicbet,1.95,1.85,10574
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,betfair_ex_eu,1.58,1.58,10574
+2026-12-09T00:01:13+00:00,open,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,williamhill,2.0,1.8,10574
+2026-12-09T00:01:13+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,betfair_ex_eu,1.21,5.5,6269
+2026-12-09T00:01:13+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,leovegas_se,1.16,5.0,6269
+2026-12-09T00:01:13+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,unibet_se,1.16,5.0,6269
+2026-12-09T00:01:13+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,williamhill,1.17,5.0,6269
+2026-12-09T00:01:13+00:00,open,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,gtbets,1.16,5.0,6269
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,leovegas_se,1.24,4.0,2399
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,unibet_se,1.24,4.0,2399
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,betfair_ex_eu,1.27,4.3,2399
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,gtbets,1.25,3.9,2399
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,betsson,1.22,4.3,2399
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,pinnacle,1.27,3.87,2399
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,williamhill,1.22,4.2,2399
+2026-12-09T00:01:13+00:00,open,cricket_international_t20,e6ae73471f633e59598a00628af24475,2026-12-10T16:00:00Z,South Africa,Bangladesh,nordicbet,1.22,4.3,2399
