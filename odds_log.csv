@@ -678,3 +678,23 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-13T15:01:10+00:00,bet,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,betfair_ex_eu,1.34,3.75,59
 2026-12-13T15:01:10+00:00,bet,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,betonlineag,1.29,3.8,59
 2026-12-13T15:01:10+00:00,bet,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,matchbook,1.34,3.75,59
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,nordicbet,2.3,1.62,2434
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,betfair_ex_eu,2.52,1.61,2434
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,williamhill,2.3,1.62,2434
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,gtbets,2.32,1.58,2434
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,nordicbet,1.95,1.85,3874
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,betfair_ex_eu,2.16,1.8,3874
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,williamhill,2.0,1.8,3874
+2026-12-13T15:40:36+00:00,close,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,gtbets,1.91,1.87,3874
+2026-12-13T15:40:36+00:00,close,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,betfair_ex_eu,38.0,1.02,-431
+2026-12-13T15:40:36+00:00,close,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,leovegas_se,10.0,1.01,-431
+2026-12-13T15:40:36+00:00,close,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,unibet_se,16.0,1.01,-431
+2026-12-13T15:40:36+00:00,close,cricket_odi,947d073d5dc46aad70cc355322088006,2026-12-13T08:30:00Z,India,Sri Lanka,williamhill,15.0,1.02,-431
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,leovegas_se,1.27,3.8,19
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,unibet_se,1.27,3.8,19
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,williamhill,1.29,3.6,19
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,nordicbet,1.28,3.6,19
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,betsson,1.28,3.6,19
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,betfair_ex_eu,1.35,3.8,19
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,betonlineag,1.29,3.8,19
+2026-12-13T15:40:36+00:00,close,cricket_international_t20,e9657bc12bda9f0b6e13e97ff5578f0e,2026-12-13T16:00:00Z,South Africa,Bangladesh,matchbook,1.33,3.9,19
