@@ -730,3 +730,21 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-15T00:01:11+00:00,open,cricket_odi,f634659a8482c7a86b5992094aa8f381,2026-12-16T08:30:00Z,India,Sri Lanka,betfair_ex_eu,1.34,3.75,1949
 2026-12-15T00:01:11+00:00,open,cricket_odi,f634659a8482c7a86b5992094aa8f381,2026-12-16T08:30:00Z,India,Sri Lanka,gtbets,1.29,3.5,1949
 2026-12-15T00:01:11+00:00,open,cricket_international_t20,072b374e72502901943a62be9914c08d,2026-12-15T03:30:00Z,Bhutan,Maldives,betfair_ex_eu,1.39,3.4,209
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,nordicbet,2.15,1.7,344
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,betfair_ex_eu,2.26,1.78,344
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,williamhill,2.15,1.7,344
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,gtbets,2.19,1.68,344
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,matchbook,2.26,1.78,344
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,354f7c285b74d670261dc358d9591222,2026-12-15T08:15:00Z,Brisbane Heat,Sydney Sixers,pinnacle,2.25,1.68,344
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,nordicbet,2.1,1.72,1784
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,betfair_ex_eu,2.18,1.83,1784
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,williamhill,2.1,1.73,1784
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,gtbets,2.08,1.76,1784
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,matchbook,2.2,1.83,1784
+2026-12-15T02:30:56+00:00,bet,cricket_big_bash,97d05c50a8a0ae29a7c5b46384ab976e,2026-12-16T08:15:00Z,Sydney Thunder,Adelaide Strikers,pinnacle,2.09,1.79,1784
+2026-12-15T02:30:56+00:00,bet,cricket_odi,f634659a8482c7a86b5992094aa8f381,2026-12-16T08:30:00Z,India,Sri Lanka,williamhill,1.3,3.5,1799
+2026-12-15T02:30:56+00:00,bet,cricket_odi,f634659a8482c7a86b5992094aa8f381,2026-12-16T08:30:00Z,India,Sri Lanka,unibet_se,1.3,3.5,1799
+2026-12-15T02:30:56+00:00,bet,cricket_odi,f634659a8482c7a86b5992094aa8f381,2026-12-16T08:30:00Z,India,Sri Lanka,leovegas_se,1.3,3.5,1799
+2026-12-15T02:30:56+00:00,bet,cricket_odi,f634659a8482c7a86b5992094aa8f381,2026-12-16T08:30:00Z,India,Sri Lanka,betfair_ex_eu,1.34,3.75,1799
+2026-12-15T02:30:56+00:00,bet,cricket_odi,f634659a8482c7a86b5992094aa8f381,2026-12-16T08:30:00Z,India,Sri Lanka,gtbets,1.29,3.5,1799
+2026-12-15T02:30:56+00:00,bet,cricket_international_t20,072b374e72502901943a62be9914c08d,2026-12-15T03:30:00Z,Bhutan,Maldives,betfair_ex_eu,1.4,3.35,59
