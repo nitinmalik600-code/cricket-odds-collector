@@ -880,3 +880,22 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-19T00:00:51+00:00,open,cricket_odi,960526175174f1570e5b4169f617471f,2026-12-19T08:30:00Z,India,Sri Lanka,williamhill,1.25,4.0,509
 2026-12-19T00:00:51+00:00,open,cricket_odi,960526175174f1570e5b4169f617471f,2026-12-19T08:30:00Z,India,Sri Lanka,unibet_se,1.27,3.75,509
 2026-12-19T00:00:51+00:00,open,cricket_odi,960526175174f1570e5b4169f617471f,2026-12-19T08:30:00Z,India,Sri Lanka,gtbets,1.25,3.95,509
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,ffab8cabd52447d6f597bb9305a5f685,2026-12-20T08:15:00Z,Perth Scorchers,Hobart Hurricanes,williamhill,1.5,2.6,494
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,ffab8cabd52447d6f597bb9305a5f685,2026-12-20T08:15:00Z,Perth Scorchers,Hobart Hurricanes,nordicbet,1.5,2.55,494
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,ffab8cabd52447d6f597bb9305a5f685,2026-12-20T08:15:00Z,Perth Scorchers,Hobart Hurricanes,gtbets,1.53,2.5,494
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,ffab8cabd52447d6f597bb9305a5f685,2026-12-20T08:15:00Z,Perth Scorchers,Hobart Hurricanes,pinnacle,1.54,2.54,494
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,ffab8cabd52447d6f597bb9305a5f685,2026-12-20T08:15:00Z,Perth Scorchers,Hobart Hurricanes,betfair_ex_eu,1.57,2.72,494
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,ffab8cabd52447d6f597bb9305a5f685,2026-12-20T08:15:00Z,Perth Scorchers,Hobart Hurricanes,matchbook,1.57,2.72,494
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,nordicbet,1.75,2.05,1934
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,williamhill,1.73,2.1,1934
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,betfair_ex_eu,1.62,2.04,1934
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,gtbets,1.75,2.05,1934
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,pinnacle,1.79,2.08,1934
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,betfair_ex_eu,1.53,2.24,3374
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,nordicbet,1.65,2.2,3374
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,williamhill,1.67,2.2,3374
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,gtbets,1.68,2.16,3374
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,betfair_ex_eu,1.67,2.0,4814
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,nordicbet,1.85,1.95,4814
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,williamhill,1.8,2.0,4814
+2026-12-20T00:00:46+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,gtbets,1.83,1.97,4814
