@@ -938,3 +938,26 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-20T08:00:48+00:00,close,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,nordicbet,1.85,1.95,4334
 2026-12-20T08:00:48+00:00,close,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,williamhill,1.8,2.0,4334
 2026-12-20T08:00:48+00:00,close,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,gtbets,1.83,1.97,4334
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,nordicbet,1.68,2.2,494
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,williamhill,1.73,2.1,494
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,betfair_ex_eu,1.78,2.26,494
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,gtbets,1.67,2.2,494
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,pinnacle,1.75,2.14,494
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,f430f0bfe5dfe8f708829deccbd83eb2,2026-12-21T08:15:00Z,Melbourne Stars,Brisbane Heat,matchbook,1.78,2.26,494
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,betfair_ex_eu,1.68,2.42,1934
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,nordicbet,1.6,2.35,1934
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,williamhill,1.62,2.3,1934
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,gtbets,1.6,2.38,1934
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,a36cae4e00d47600905b6a52b240171e,2026-12-22T08:15:00Z,Sydney Sixers,Melbourne Renegades,pinnacle,1.58,2.45,1934
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,betfair_ex_eu,1.78,2.12,3374
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,nordicbet,1.75,2.05,3374
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,williamhill,1.8,2.0,3374
+2026-12-21T00:01:10+00:00,open,cricket_big_bash,e57766accba6d415192fc73b6e243f6b,2026-12-23T08:15:00Z,Adelaide Strikers,Sydney Thunder,gtbets,1.8,1.98,3374
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,unibet_se,1.17,5.0,2249
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,betfair_ex_eu,1.23,5.0,2249
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,williamhill,1.29,3.6,2249
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,pinnacle,1.18,4.94,2249
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,nordicbet,1.25,3.9,2249
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,betsson,1.25,3.9,2249
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,gtbets,1.2,4.42,2249
+2026-12-21T00:01:10+00:00,open,cricket_international_t20,ab6cccda16d56d9412b00f4f84dd74ce,2026-12-22T13:30:00Z,India,Sri Lanka,leovegas_se,1.17,5.0,2249
