@@ -1121,3 +1121,25 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-24T13:10:32+00:00,close,cricket_international_t20,25382e26fc54a66b3e71a6079a913381,2026-12-24T13:30:00Z,India,Sri Lanka,gtbets,1.2,4.32,19
 2026-12-24T13:10:32+00:00,close,cricket_international_t20,25382e26fc54a66b3e71a6079a913381,2026-12-24T13:30:00Z,India,Sri Lanka,pinnacle,1.18,4.9,19
 2026-12-24T13:10:32+00:00,close,cricket_international_t20,25382e26fc54a66b3e71a6079a913381,2026-12-24T13:30:00Z,India,Sri Lanka,matchbook,1.25,4.9,19
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7afee894b819a011c6282f27875fedba,2026-12-26T07:05:00Z,Sydney Sixers,Brisbane Heat,williamhill,1.62,2.3,1864
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7afee894b819a011c6282f27875fedba,2026-12-26T07:05:00Z,Sydney Sixers,Brisbane Heat,nordicbet,1.65,2.25,1864
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7afee894b819a011c6282f27875fedba,2026-12-26T07:05:00Z,Sydney Sixers,Brisbane Heat,gtbets,1.65,2.25,1864
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7afee894b819a011c6282f27875fedba,2026-12-26T07:05:00Z,Sydney Sixers,Brisbane Heat,betfair_ex_eu,1.72,2.32,1864
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7afee894b819a011c6282f27875fedba,2026-12-26T07:05:00Z,Sydney Sixers,Brisbane Heat,pinnacle,1.66,2.29,1864
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7afee894b819a011c6282f27875fedba,2026-12-26T07:05:00Z,Sydney Sixers,Brisbane Heat,matchbook,1.61,2.14,1864
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7d5a0e299dfd123175ecc9f5cf4ba421,2026-12-26T10:15:00Z,Perth Scorchers,Melbourne Stars,nordicbet,1.5,2.55,2054
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7d5a0e299dfd123175ecc9f5cf4ba421,2026-12-26T10:15:00Z,Perth Scorchers,Melbourne Stars,williamhill,1.53,2.5,2054
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7d5a0e299dfd123175ecc9f5cf4ba421,2026-12-26T10:15:00Z,Perth Scorchers,Melbourne Stars,gtbets,1.51,2.55,2054
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7d5a0e299dfd123175ecc9f5cf4ba421,2026-12-26T10:15:00Z,Perth Scorchers,Melbourne Stars,betfair_ex_eu,1.55,2.74,2054
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7d5a0e299dfd123175ecc9f5cf4ba421,2026-12-26T10:15:00Z,Perth Scorchers,Melbourne Stars,matchbook,1.48,2.48,2054
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,7d5a0e299dfd123175ecc9f5cf4ba421,2026-12-26T10:15:00Z,Perth Scorchers,Melbourne Stars,pinnacle,1.5,2.66,2054
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,gtbets,2.01,1.78,3374
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,nordicbet,2.05,1.75,3374
+2026-12-25T00:01:05+00:00,open,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,williamhill,2.1,1.73,3374
+2026-12-25T00:01:05+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,leovegas_se,1.18,4.85,3689
+2026-12-25T00:01:05+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,unibet_se,1.18,4.85,3689
+2026-12-25T00:01:05+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,betfair_ex_eu,1.22,4.5,3689
+2026-12-25T00:01:05+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,betsson,1.17,4.9,3689
+2026-12-25T00:01:05+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,nordicbet,1.17,4.9,3689
+2026-12-25T00:01:05+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,williamhill,1.17,5.0,3689
+2026-12-25T00:01:05+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,gtbets,1.16,5.0,3689
