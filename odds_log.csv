@@ -1190,3 +1190,26 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-27T00:00:51+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,gtbets,1.18,4.7,809
 2026-12-27T00:00:51+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,pinnacle,1.18,4.94,809
 2026-12-27T00:00:51+00:00,open,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,matchbook,1.26,4.7,809
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,gtbets,1.97,1.81,54
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,nordicbet,2.0,1.8,54
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,williamhill,2.0,1.8,54
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,pinnacle,2.05,1.81,54
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,betfair_ex_eu,2.06,1.92,54
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,75d27655725ed724ec98c0283e724692,2026-12-27T08:15:00Z,Sydney Thunder,Melbourne Renegades,matchbook,2.06,1.92,54
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,56f616891933aac76c53f6c15976949e,2026-12-28T08:15:00Z,Brisbane Heat,Adelaide Strikers,betfair_ex_eu,1.85,1.86,1494
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,56f616891933aac76c53f6c15976949e,2026-12-28T08:15:00Z,Brisbane Heat,Adelaide Strikers,nordicbet,1.95,1.85,1494
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,56f616891933aac76c53f6c15976949e,2026-12-28T08:15:00Z,Brisbane Heat,Adelaide Strikers,williamhill,2.0,1.8,1494
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,56f616891933aac76c53f6c15976949e,2026-12-28T08:15:00Z,Brisbane Heat,Adelaide Strikers,gtbets,1.92,1.88,1494
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,56f616891933aac76c53f6c15976949e,2026-12-28T08:15:00Z,Brisbane Heat,Adelaide Strikers,pinnacle,1.94,1.91,1494
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,e2e522ad2c092914ef58d3e8417dd8bf,2026-12-29T08:15:00Z,Hobart Hurricanes,Melbourne Stars,williamhill,2.0,1.8,2934
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,e2e522ad2c092914ef58d3e8417dd8bf,2026-12-29T08:15:00Z,Hobart Hurricanes,Melbourne Stars,nordicbet,2.0,1.8,2934
+2026-12-27T07:20:30+00:00,bet,cricket_big_bash,e2e522ad2c092914ef58d3e8417dd8bf,2026-12-29T08:15:00Z,Hobart Hurricanes,Melbourne Stars,gtbets,2.02,1.78,2934
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,leovegas_se,1.2,4.5,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,unibet_se,1.2,4.5,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,betfair_ex_eu,1.26,4.7,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,betsson,1.22,4.2,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,nordicbet,1.22,4.2,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,williamhill,1.22,4.2,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,gtbets,1.2,4.4,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,pinnacle,1.21,4.42,369
+2026-12-27T07:20:30+00:00,bet,cricket_international_t20,aadc2c8c705bde95f9593c1aa63f2001,2026-12-27T13:30:00Z,India,Sri Lanka,matchbook,1.26,4.7,369
