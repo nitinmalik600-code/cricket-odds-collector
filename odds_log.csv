@@ -1358,3 +1358,32 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-30T08:00:52+00:00,close,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,leovegas_se,1.02,12.0,5789
 2026-12-30T08:00:52+00:00,close,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,williamhill,1.03,13.0,5789
 2026-12-30T08:00:52+00:00,close,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,unibet_se,1.02,13.0,5789
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9c80d295f50899ae5097d4eb42ffc94d,2026-12-31T08:15:00Z,Adelaide Strikers,Melbourne Stars,williamhill,2.1,1.73,494
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9c80d295f50899ae5097d4eb42ffc94d,2026-12-31T08:15:00Z,Adelaide Strikers,Melbourne Stars,nordicbet,2.1,1.75,494
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9c80d295f50899ae5097d4eb42ffc94d,2026-12-31T08:15:00Z,Adelaide Strikers,Melbourne Stars,leovegas_se,2.1,1.72,494
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9c80d295f50899ae5097d4eb42ffc94d,2026-12-31T08:15:00Z,Adelaide Strikers,Melbourne Stars,gtbets,2.1,1.73,494
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9c80d295f50899ae5097d4eb42ffc94d,2026-12-31T08:15:00Z,Adelaide Strikers,Melbourne Stars,pinnacle,2.14,1.75,494
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9c80d295f50899ae5097d4eb42ffc94d,2026-12-31T08:15:00Z,Adelaide Strikers,Melbourne Stars,betfair_ex_eu,2.2,1.82,494
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9c80d295f50899ae5097d4eb42ffc94d,2026-12-31T08:15:00Z,Adelaide Strikers,Melbourne Stars,matchbook,2.2,1.82,494
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,nordicbet,2.2,1.65,1739
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,williamhill,2.2,1.67,1739
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,gtbets,2.25,1.65,1739
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,leovegas_se,2.2,1.65,1739
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,pinnacle,2.28,1.66,1739
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,betfair_ex_eu,2.26,1.59,1739
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,williamhill,1.73,2.1,1934
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,leovegas_se,1.72,2.1,1934
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,nordicbet,1.72,2.1,1934
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,gtbets,1.7,2.15,1934
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,betfair_ex_eu,1.71,2.24,1934
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,pinnacle,1.69,2.22,1934
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,leovegas_se,2.12,1.7,3374
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,williamhill,2.15,1.7,3374
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,nordicbet,2.15,1.7,3374
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,betfair_ex_eu,2.14,1.67,3374
+2026-12-31T00:00:51+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,gtbets,2.32,1.61,3374
+2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,betfair_ex_eu,1.06,15.0,4829
+2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,leovegas_se,1.02,12.0,4829
+2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,williamhill,1.03,13.0,4829
+2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,unibet_se,1.02,13.0,4829
+2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,gtbets,1.02,12.0,4829
