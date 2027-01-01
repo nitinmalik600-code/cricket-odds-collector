@@ -1387,3 +1387,27 @@ snapshot_utc,kind,sport,event_id,commence_utc,home,away,bookmaker,odds_home,odds
 2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,williamhill,1.03,13.0,4829
 2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,unibet_se,1.02,13.0,4829
 2026-12-31T00:00:51+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,gtbets,1.02,12.0,4829
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,nordicbet,2.2,1.65,299
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,williamhill,2.2,1.67,299
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,gtbets,2.2,1.64,299
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,leovegas_se,2.2,1.65,299
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,pinnacle,2.24,1.69,299
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,betfair_ex_eu,2.36,1.72,299
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,8386eafcfc62cb6e60386959f46f5e3d,2027-01-01T05:00:00Z,Melbourne Renegades,Sydney Sixers,matchbook,2.34,1.73,299
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,williamhill,1.8,2.0,494
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,leovegas_se,1.75,2.05,494
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,nordicbet,1.78,2.05,494
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,gtbets,1.73,2.08,494
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,betfair_ex_eu,1.87,2.12,494
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,pinnacle,1.77,2.11,494
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,9dfb5b69ecad99c290f8333f483273f7,2027-01-01T08:15:00Z,Brisbane Heat,Hobart Hurricanes,matchbook,1.87,2.12,494
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,leovegas_se,2.18,1.67,1934
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,williamhill,2.2,1.67,1934
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,nordicbet,2.2,1.68,1934
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,betfair_ex_eu,2.26,1.66,1934
+2027-01-01T00:00:46+00:00,open,cricket_big_bash,0a0f0e13710dc653d49cbd660694b29e,2027-01-02T08:15:00Z,Sydney Thunder,Perth Scorchers,gtbets,2.28,1.64,1934
+2027-01-01T00:00:46+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,betfair_ex_eu,1.06,15.5,3389
+2027-01-01T00:00:46+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,leovegas_se,1.02,12.0,3389
+2027-01-01T00:00:46+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,williamhill,1.03,13.0,3389
+2027-01-01T00:00:46+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,unibet_se,1.02,13.0,3389
+2027-01-01T00:00:46+00:00,open,cricket_odi,b378152d7f6026fced98b49692351227,2027-01-03T08:30:00Z,India,Zimbabwe,gtbets,1.04,11.5,3389
